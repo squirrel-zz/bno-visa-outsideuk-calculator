@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small sensible defaults */
+html,
+body {
+  height: 100%;
+}
+
+/* iOS date input zoom avoidance */
+input,
+select,
+button,
+textarea {
+  font-size: 16px;
+}
+
